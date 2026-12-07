@@ -25,6 +25,13 @@ A real-time chat application that allows users to communicate with each other.
 **Ashutosh Walke**
 
 B.Sc. Information Technology Student
-
 ---
 ⭐ Thank you for visiting my project!
+
+## 📸 Screenshots
+
+### Login Page 1
+![Login Page 1](screenshot/Screenshot%20(80).png)
+
+### Login Page 2
+![Login Page 2](screenshot/Screenshot%20(82).png)
